@@ -4,7 +4,7 @@ In this wiki find out how to use the tool, setup the config file and learn how y
 
 ## Table of Contents
 - [Home](https://github.com/Signiant/External-user-provisioning/wiki/)
-- [How to](https://github.com/Signiant/External-user-provisioning/wiki/how)
+- [How to](https://github.com/Signiant/External-user-provisioning/wiki/How-to)
 - [Setup](https://github.com/Signiant/External-user-provisioning/wiki/Setup)
 - [Extend the Tool](https://github.com/Signiant/External-user-provisioning/wiki/Extending)
   - [Modifying plugins](https://github.com/Signiant/External-user-provisioning/wiki/Extending-:-modify)
