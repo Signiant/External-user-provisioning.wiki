@@ -1,8 +1,8 @@
-Each plugin has two functions: InviteUser() and removeUser(). These functions handle all the steps required for their respective API services. Modifying the plugins is as simple as updating the function in the Python file in External-user-provisioning/project/plugins/<plugin_name>.
+Each plugin has two functions: InviteUser() and removeUser(). These functions handle all the steps required for their respective API services. Modifying the plugins is as simple as updating the function in the Python file in the folder /project/plugins/<plugin_name>.
 
 For information on how to setup authentication token head to [Setup](https://github.com/Signiant/External-user-provisioning/wiki/Setup)
 
-Below contains the APIs used for this tool.
+Below contains the APIs used for user invite and removal.
 
 ## API Documentation Links
 
